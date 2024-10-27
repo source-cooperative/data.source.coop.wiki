@@ -4,8 +4,8 @@ The [Source Cooperative Data Proxy](https://data.source.coop) (commonly referred
 
 The data proxy does the following:
 1. [Authenticates Requests](https://github.com/source-cooperative/data.source.coop/wiki/Authentication)
-2. Authorizes Requests
-3. Routes Requests
+2. Routes Requests
+3. Authorizes Requests
 4. Translates Requests from S3
 5. Forwards Requests
 6. Translates Responses to S3
